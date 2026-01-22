@@ -67,7 +67,7 @@ We may update this privacy policy from time to time. We will notify users of any
 
 If you have questions about this privacy policy, please contact us at:
 
-**Email:** besiktask1903@gmail.com
+**Email:** iamdebugging@gmail.com
 
 ---
 
